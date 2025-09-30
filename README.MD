@@ -1,4 +1,5 @@
 <h1 align="center">✨ Full-Stack Chat App with Auth & Emails ✨</h1>
+Demo Link - https://besocial-5botq.sevalla.app/
 
 Highlights:
 
